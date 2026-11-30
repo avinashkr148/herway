@@ -180,12 +180,11 @@ Open a pull request into `main` and include a concise summary, the affected plat
 
 ## Acknowledgements
 
-I contributed to HerWay through product direction and hands-on coding. I built and refined
-mobile screens and user flows, wrote and integrated React Native and TypeScript features,
-configured Expo navigation and app behavior, and connected Supabase authentication,
-database, storage, and service workflows. I also tested and refined the experience across
-platforms.
+AI helped me get HerWay started by generating boilerplate and the initial project
+structure. I shaped the app around my idea, then built and refined its screens and flows,
+wrote React Native and TypeScript features, and connected Supabase authentication,
+database, and storage. I also tested and improved the app across platforms.
 
-I used AI tools as development assistants for brainstorming, implementation suggestions,
-and review. I directed the work, chose what to build, adapted and integrated the code, and
-remain responsible for the finished app.
+I used AI along the way to brainstorm, draft code, and review changes. I chose the
+direction, checked and adapted what it generated, and brought the pieces together into
+the app.
