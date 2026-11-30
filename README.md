@@ -79,11 +79,7 @@ These migrations create the tables, RLS policies, private `trip-feedback-images`
 
 1. Go to **Authentication → Sign In / Providers → Phone** and enable Phone authentication.
 2. For development, add test numbers in **Authentication → Providers → Phone → Test Phone Numbers and OTPs**.
-3. This app receives a 10-digit Indian mobile number and sends Supabase `+91<mobile>`. Configure test OTPs with the country code and no `+`, for example:
-
-   ```text
-   918521727284=123455,919999999999=123456
-   ```
+3. This app receives a 10-digit Indian mobile number and sends Supabase `+91<mobile>`. Configure your own development test numbers and OTPs in the Supabase dashboard. Never put real user numbers, passwords, or reusable OTPs in source control.
 
 4. For production, configure an SMS provider and meet Indian SMS/DLT requirements.
 
@@ -168,3 +164,27 @@ npx expo lint
 - Do not edit generated `android/` or `ios/` directories by hand.
 - Add native behavior with `app.json` and config plugins.
 - Never commit `.env`, Supabase service-role keys, or SMS-provider credentials.
+
+## Contributing and branches
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, branch naming, pull request, and review guidance.
+
+The `main` branch is the stable integration branch. Create a short-lived branch from `main` for each change, using one of these prefixes:
+
+- `feature/<short-name>` for a user-facing feature
+- `fix/<short-name>` for a bug fix
+- `docs/<short-name>` for documentation
+- `chore/<short-name>` for maintenance
+
+Open a pull request into `main` and include a concise summary, the affected platform(s), and the checks you ran. Do not push directly to `main`.
+
+## Acknowledgements
+
+AI helped me get HerWay started by generating boilerplate and the initial project
+structure. I shaped the app around my idea, then built and refined its screens and flows,
+wrote React Native and TypeScript features, and connected Supabase authentication,
+database, and storage. I also tested and improved the app across platforms.
+
+I used AI along the way to brainstorm, draft code, and review changes. I chose the
+direction, checked and adapted what it generated, and brought the pieces together into
+the app.
